@@ -5,6 +5,7 @@ import pickle
 from typing import List, Any
 from sentence_transformers import SentenceTransformer
 from src.embedding import EmbeddingPipeline
+from src.bm25 import BM25, rrf
 
 class FaissVectorStore:
     def __init__(self, persist_dir: str = "faiss_store", embedding_model: str = "all-MiniLM-L6-v2", chunk_size: int = 1024, chunk_overlap: int = 200):
@@ -29,6 +30,7 @@ class FaissVectorStore:
         ]
         self.add_embeddings(np.array(embeddings).astype('float32'), metadatas)
         self.save()
+        self.bm25 = BM25([m["text"] for m in self.metadata])
         print(f"[INFO] Vector store built and saved to {self.persist_dir}")
 
     def add_embeddings(self, embeddings: np.ndarray, metadatas: List[Any] = None):
@@ -54,6 +56,7 @@ class FaissVectorStore:
         self.index = faiss.read_index(faiss_path)
         with open(meta_path, "rb") as f:
             self.metadata = pickle.load(f)
+        self.bm25 = BM25([m["text"] for m in self.metadata])
         print(f"[INFO] Loaded Faiss index and metadata from {self.persist_dir}")
 
     def search(self, query_embedding: np.ndarray, top_k: int = 5):
@@ -70,6 +73,11 @@ class FaissVectorStore:
         print(f"[INFO] Querying vector store for: '{query_text}'")
         query_emb = self.model.encode([query_text], normalize_embeddings=True).astype('float32')
         return self.search(query_emb, top_k=top_k)
+    
+    def hybrid_query(self, query_text: str, top_k: int = 5):
+        dense = [int(r["index"]) for r in self.query(query_text, top_k=20)]
+        ids = rrf(dense, self.bm25.search(query_text, 20))[:top_k]
+        return [{"index": i, "metadata": self.metadata[i]} for i in ids]
 
 # Example usage
 if __name__ == "__main__":
