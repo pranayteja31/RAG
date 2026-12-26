@@ -1,3 +1,4 @@
+import logging
 import hashlib
 import pickle
 from pathlib import Path
@@ -7,6 +8,8 @@ import numpy as np
 from src.bm25 import BM25
 from src.data_loader import load_all_documents
 from src.embedding import EmbeddingPipeline
+
+log = logging.getLogger(__name__)
 
 
 def sync(store, data_dir="data"):
@@ -44,4 +47,4 @@ def sync(store, data_dir="data"):
     store.add_embeddings(np.vstack(vectors), metadata)
     store.save()
     store.bm25 = BM25([m["text"] for m in metadata])
-    print(f"[INFO] Embedded {embedded} of {len(by_file)} files; the rest came from the cache.")
+    log.info(f"Embedded {embedded} of {len(by_file)} files; the rest came from the cache.")

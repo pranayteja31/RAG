@@ -346,7 +346,8 @@ st.title("Ask your documents")
 
 with st.sidebar:
     key = st.text_input("Upload key", type="password")
-    upload = st.file_uploader("Add a document", type=["pdf", "txt", "csv", "xlsx", "docx", "json"])
+    upload = st.file_uploader("Add a document", type=["pdf", "txt", "csv", "xlsx", "docx", "json"],
+                              max_upload_size=10)  # MB, same limit as the API
     if upload and st.button("Upload"):
         with st.spinner("Indexing..."):
             r = httpx.post(f"{API}/ingest", files={"file": (upload.name, upload.getvalue())},
@@ -354,7 +355,8 @@ with st.sidebar:
         if r.is_success:
             st.success("Added")
         else:
-            st.error(r.text)
+            is_json = r.headers.get("content-type", "").startswith("application/json")
+            st.error(r.json()["detail"] if is_json else f"Upload failed ({r.status_code})")
 
 for message in history:
     with st.chat_message(message["role"]):
