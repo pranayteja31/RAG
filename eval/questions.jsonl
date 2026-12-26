@@ -1,0 +1,46 @@
+{"question": "How often did large language models hallucinate on questions about legal cases?", "source": "11.pdf", "page": 1}
+{"question": "Why can't simply prompting an LLM answer questions about private data such as email or medical records?", "source": "11.pdf", "page": 1}
+{"question": "What is the difference between sparse retrieval and dense retrieval in an ad hoc IR system?", "source": "11.pdf", "page": 2}
+{"question": "What does the bag-of-words model ignore and what does it keep?", "source": "11.pdf", "page": 3}
+{"question": "Why is the logarithm of the word count used for term frequency?", "source": "11.pdf", "page": 5}
+{"question": "How is inverse document frequency defined?", "source": "11.pdf", "page": 5}
+{"question": "In the sweet love example, which document ranks higher under tf-idf cosine scoring?", "source": "11.pdf", "page": 6}
+{"question": "What do the parameters k and b control in BM25?", "source": "11.pdf", "page": 7}
+{"question": "What are the two parts of an inverted index?", "source": "11.pdf", "page": 8}
+{"question": "How are precision and recall defined for a retrieval system?", "source": "11.pdf", "page": 9}
+{"question": "How is mean average precision calculated?", "source": "11.pdf", "page": 11}
+{"question": "What is the vocabulary mismatch problem?", "source": "11.pdf", "page": 12}
+{"question": "Why is a bi-encoder cheaper but less accurate than a full query-document encoder?", "source": "11.pdf", "page": 13}
+{"question": "How does ColBERT score a query against a document?", "source": "11.pdf", "page": 14}
+{"question": "What three steps make up the basic RAG algorithm?", "source": "11.pdf", "page": 16}
+{"question": "What is agent-based RAG?", "source": "11.pdf", "page": 17}
+{"question": "What is the difference between open book and closed book question answering?", "source": "11.pdf", "page": 18}
+{"question": "How is the token F1 score used to evaluate free-text answers?", "source": "11.pdf", "page": 19}
+{"question": "What BLEU score did the Transformer reach on English-to-German translation?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 0}
+{"question": "Why does the sequential nature of recurrent models limit training?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 1}
+{"question": "How many identical layers are in the Transformer encoder, and what is the output dimension d_model?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 2}
+{"question": "Why are the dot products divided by the square root of d_k in attention?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 3}
+{"question": "How many attention heads does the Transformer use and what is the size of each?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 4}
+{"question": "What is the inner-layer dimensionality of the position-wise feed-forward network?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 4}
+{"question": "Why did the authors choose sinusoidal positional encodings over learned ones?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 5}
+{"question": "What hardware was used to train the Transformer and how long did the base model take?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 6}
+{"question": "Which optimizer was used to train the Transformer and with what beta values?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 6}
+{"question": "What is the effect of label smoothing on perplexity and BLEU?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 7}
+{"question": "What did replacing sinusoidal positional encoding with learned embeddings show in the model variations?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 8}
+{"question": "How much faster can DDIMs generate samples than DDPMs in wall-clock time?", "source": "AnirudhResearchPaper1.pdf", "page": 0}
+{"question": "How long does it take to sample 50k small images from a DDPM compared with a GAN?", "source": "AnirudhResearchPaper1.pdf", "page": 0}
+{"question": "What is the consistency property of DDIM samples?", "source": "AnirudhResearchPaper1.pdf", "page": 1}
+{"question": "Why does a DDPM need a large number of forward steps T such as 1000?", "source": "AnirudhResearchPaper1.pdf", "page": 2}
+{"question": "What value of sigma makes the forward process deterministic and gives the DDIM?", "source": "AnirudhResearchPaper1.pdf", "page": 5}
+{"question": "Which metric is used to measure image sample quality in the DDIM experiments?", "source": "AnirudhResearchPaper1.pdf", "page": 7}
+{"question": "How does the DDIM reconstruction error change as the number of steps S increases?", "source": "AnirudhResearchPaper1.pdf", "page": 9}
+{"question": "Which image datasets and resolutions were used in the DDIM experiments?", "source": "AnirudhResearchPaper1.pdf", "page": 19}
+{"question": "How are interpolations between two DDIM samples generated?", "source": "AnirudhResearchPaper1.pdf", "page": 21}
+{"question": "What unique dataset was used in the Amazon Rainforest RAG study?", "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf", "page": 1}
+{"question": "Which similarity measure does the modular RAG benchmark use between embedding vectors?", "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf", "page": 2}
+{"question": "How is the average similarity score used to benchmark model configurations?", "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf", "page": 3}
+{"question": "Which combination of LLM and similarity score achieved 0.997 in the RAG experiment?", "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf", "page": 6}
+{"question": "What limitation do the authors note about the quality of the training data?", "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf", "page": 8}
+{"question": "Which college does Pranay study at and in which degree?", "source": "Personal_Profile_Pranay_Teja.pdf", "page": 0}
+{"question": "What technologies were used to build the WanderLust project?", "source": "Personal_Profile_Pranay_Teja.pdf", "page": 1}
+{"question": "How does the Bujji v3 robotic head split work between the laptop and the microcontroller?", "source": "Personal_Profile_Pranay_Teja.pdf", "page": 3}

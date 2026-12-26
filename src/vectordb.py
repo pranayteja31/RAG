@@ -34,7 +34,7 @@ class FaissVectorStore:
     def add_embeddings(self, embeddings: np.ndarray, metadatas: List[Any] = None):
         dim = embeddings.shape[1]
         if self.index is None:
-            self.index = faiss.IndexFlatL2(dim)
+            self.index = faiss.IndexFlatIP(dim)
         self.index.add(embeddings)
         if metadatas:
             self.metadata.extend(metadatas)
@@ -68,7 +68,7 @@ class FaissVectorStore:
 
     def query(self, query_text: str, top_k: int = 5):
         print(f"[INFO] Querying vector store for: '{query_text}'")
-        query_emb = self.model.encode([query_text]).astype('float32')
+        query_emb = self.model.encode([query_text], normalize_embeddings=True).astype('float32')
         return self.search(query_emb, top_k=top_k)
 
 # Example usage

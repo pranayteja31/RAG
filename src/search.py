@@ -47,8 +47,10 @@ class RAGSearch:
             return "No relevant documents found."
 
         prompt = (
-            f"Summarize the following context for the query: '{query}'\n\n"
-            f"Context:\n{context}\n\nSummary:"
+            "You are a helpful AI assistant. Answer the question using only the context below. "
+            "If the context doesn't contain enough information, say so.\n\n"
+            f"Context:\n{context}\n\n"
+            f"Question: {query}\n\nAnswer:"
         )
         response = self.client.models.generate_content(
             model=self.llm_model,
