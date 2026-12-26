@@ -13,3 +13,5 @@ wheels/
 #data
 faiss_store/
 data/vector_store
+# uploaded files
+data/uploads/

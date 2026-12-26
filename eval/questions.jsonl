@@ -27,15 +27,15 @@
 {"question": "Which optimizer was used to train the Transformer and with what beta values?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 6}
 {"question": "What is the effect of label smoothing on perplexity and BLEU?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 7}
 {"question": "What did replacing sinusoidal positional encoding with learned embeddings show in the model variations?", "source": "NIPS-2017-attention-is-all-you-need-Paper.pdf", "page": 8}
-{"question": "How much faster can DDIMs generate samples than DDPMs in wall-clock time?", "source": "AnirudhResearchPaper1.pdf", "page": 0}
-{"question": "How long does it take to sample 50k small images from a DDPM compared with a GAN?", "source": "AnirudhResearchPaper1.pdf", "page": 0}
-{"question": "What is the consistency property of DDIM samples?", "source": "AnirudhResearchPaper1.pdf", "page": 1}
-{"question": "Why does a DDPM need a large number of forward steps T such as 1000?", "source": "AnirudhResearchPaper1.pdf", "page": 2}
-{"question": "What value of sigma makes the forward process deterministic and gives the DDIM?", "source": "AnirudhResearchPaper1.pdf", "page": 5}
-{"question": "Which metric is used to measure image sample quality in the DDIM experiments?", "source": "AnirudhResearchPaper1.pdf", "page": 7}
-{"question": "How does the DDIM reconstruction error change as the number of steps S increases?", "source": "AnirudhResearchPaper1.pdf", "page": 9}
-{"question": "Which image datasets and resolutions were used in the DDIM experiments?", "source": "AnirudhResearchPaper1.pdf", "page": 19}
-{"question": "How are interpolations between two DDIM samples generated?", "source": "AnirudhResearchPaper1.pdf", "page": 21}
+{"question": "How much faster can DDIMs generate samples than DDPMs in wall-clock time?", "source": "DDIM_Song_et_al_ICLR2021.pdf", "page": 0}
+{"question": "How long does it take to sample 50k small images from a DDPM compared with a GAN?", "source": "DDIM_Song_et_al_ICLR2021.pdf", "page": 0}
+{"question": "What is the consistency property of DDIM samples?", "source": "DDIM_Song_et_al_ICLR2021.pdf", "page": 1}
+{"question": "Why does a DDPM need a large number of forward steps T such as 1000?", "source": "DDIM_Song_et_al_ICLR2021.pdf", "page": 2}
+{"question": "What value of sigma makes the forward process deterministic and gives the DDIM?", "source": "DDIM_Song_et_al_ICLR2021.pdf", "page": 4}
+{"question": "Which metric is used to measure image sample quality in the DDIM experiments?", "source": "DDIM_Song_et_al_ICLR2021.pdf", "page": 6}
+{"question": "How does the DDIM reconstruction error change as the number of steps S increases?", "source": "DDIM_Song_et_al_ICLR2021.pdf", "page": 8}
+{"question": "Which image datasets and resolutions were used in the DDIM experiments?", "source": "DDIM_Song_et_al_ICLR2021.pdf", "page": 17}
+{"question": "How are interpolations between two DDIM samples generated?", "source": "DDIM_Song_et_al_ICLR2021.pdf", "page": 18}
 {"question": "What unique dataset was used in the Amazon Rainforest RAG study?", "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf", "page": 1}
 {"question": "Which similarity measure does the modular RAG benchmark use between embedding vectors?", "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf", "page": 2}
 {"question": "How is the average similarity score used to benchmark model configurations?", "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf", "page": 3}
