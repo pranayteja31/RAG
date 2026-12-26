@@ -15,3 +15,6 @@ faiss_store/
 data/vector_store
 # uploaded files
 data/uploads/
+
+# private notes
+INTERVIEW_NOTES.md

@@ -40,13 +40,13 @@ The notebook is ahead of the app. Its "streaming" prints a finished answer in sl
 
 ## P2: production signals
 
-- [ ] FastAPI: `/ingest`, `/query`, real token streaming
-- [ ] Small UI (Streamlit) with upload and clickable sources
-- [ ] Conversation memory with follow-up question rewriting
-- [ ] pytest for chunking, retrieval and empty/bad input; GitHub Actions
-- [ ] `logging` in place of `print`; record latency and token cost per query
-- [ ] Retries on LLM errors, file type and size limits on upload, prompt-injection handling for document text
-- [ ] Dockerfile and a live demo link (with rate limiting)
+- [x] FastAPI: `/ingest`, `/query`, real token streaming
+- [x] Small UI (Streamlit) with upload and clickable sources
+- [x] Conversation memory with follow-up question rewriting
+- [x] pytest for chunking, retrieval and empty/bad input; GitHub Actions
+- [x] `logging` in place of `print`; record latency and token cost per query
+- [x] Retries on LLM errors, file type and size limits on upload, prompt-injection handling for document text
+- [x] Dockerfile and a live demo link (with rate limiting)
 
 ## P3: package it
 
