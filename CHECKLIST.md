@@ -15,28 +15,28 @@ The notebook is ahead of the app. Its "streaming" prints a finished answer in sl
 
 ## P0: fix before pushing to GitHub
 
-- [ ] Add `.env` to `.gitignore` (it is not ignored now)
-- [ ] Ignore the generated indexes (`faiss_store/`, `data/vector_store/`); PDFs and text files stay in the repo
-- [ ] `vectordb.search`: skip `idx == -1` (when `top_k` exceeds the vector count, it returns the last chunk)
-- [ ] `JSONLoader` has no `jq_schema`, so every JSON file fails
-- [ ] Excel and Word loaders need `unstructured` and `docx2txt`, which are not listed as dependencies
-- [ ] `TextLoader` needs `encoding="utf-8"` (Windows default can fail)
-- [ ] Store `source` and `page` in FAISS metadata (only `text` is kept, so the app cannot cite)
-- [ ] `app.py` re-embeds everything on every run and loads the embedding model three times
-- [ ] One dependency list: `requirements.txt` lacks `google-genai`; drop unused groq, openai, langgraph, typesense
-- [ ] Remove the `src/rag` "Hello" stub or point the script at the real app
-- [ ] First commit, then small meaningful commits
+- [x] Add `.env` to `.gitignore` (it is not ignored now)
+- [x] Ignore the generated indexes (`faiss_store/`, `data/vector_store/`); PDFs and text files stay in the repo
+- [x] `vectordb.search`: skip `idx == -1` (when `top_k` exceeds the vector count, it returns the last chunk)
+- [x] `JSONLoader` has no `jq_schema`, so every JSON file fails
+- [x] Excel and Word loaders need `unstructured` and `docx2txt`, which are not listed as dependencies
+- [x] `TextLoader` needs `encoding="utf-8"` (Windows default can fail)
+- [x] Store `source` and `page` in FAISS metadata (only `text` is kept, so the app cannot cite)
+- [x] `app.py` re-embeds everything on every run and loads the embedding model three times
+- [x] One dependency list: `requirements.txt` lacks `google-genai`; drop unused groq, openai, langgraph, typesense
+- [x] Remove the `src/rag` "Hello" stub or point the script at the real app
+- [x] First commit, then small meaningful commits
 
 ## P1: what makes it stand out
 
-- [ ] **One pipeline.** Move the notebook's good parts into `src/`, pick one vector store
-- [ ] **Evaluation.** 30-50 question/answer/source triples; measure recall@k, MRR, faithfulness. Do this first, so each item below has a before/after number
-- [ ] **From-scratch pieces.** Write your own chunker, cosine search and BM25 (the project now leans on LangChain)
-- [ ] **Hybrid search.** BM25 + dense, merged with reciprocal rank fusion
-- [ ] **Re-ranking.** Cross-encoder over the top 20
-- [ ] **Chunking experiments.** Compare sizes and structure-aware splitting; publish the table
-- [ ] **Grounded answers.** Inline citations, "I don't know" when retrieval is weak
-- [ ] **Incremental indexing.** Hash files; re-embed only changed ones
+- [x] **One pipeline.** Move the notebook's good parts into `src/`, pick one vector store
+- [x] **Evaluation.** 30-50 question/answer/source triples; measure recall@k, MRR, faithfulness. Do this first, so each item below has a before/after number
+- [x] **From-scratch pieces.** Write your own chunker, cosine search and BM25 (the project now leans on LangChain)
+- [x] **Hybrid search.** BM25 + dense, merged with reciprocal rank fusion
+- [x] **Re-ranking.** Cross-encoder over the top 20
+- [x] **Chunking experiments.** Compare sizes and structure-aware splitting; publish the table
+- [x] **Grounded answers.** Inline citations, "I don't know" when retrieval is weak
+- [x] **Incremental indexing.** Hash files; re-embed only changed ones
 
 ## P2: production signals
 
