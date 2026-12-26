@@ -1,0 +1,30 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Pranay Teja", email = "saipranaytejay@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "docx2txt>=0.10",
+    "faiss-cpu>=1.16.1",
+    "google-genai>=3.9.0",
+    "grpcio>=1.86.0",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.3",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.3",
+    "langchain-text-splitters>=1.2.0",
+    "pymupdf>=2.2",
+    "pypdf>=7.3.1",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "transformers>=5.27.0",
+    "unstructured[xlsx]>=0.27.40",
+]
+
+
+
